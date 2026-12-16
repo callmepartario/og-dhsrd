@@ -4437,7 +4437,7 @@ function printRanges() {
 	iRange += "<p>Range is measured from the source of an effect (for example, the attacker or spellcaster) to the target or object of an effect. A <a href='#define-weapon'>weapon</a>, spell, ability, item, or other effect's stated range is a maximum range. Usually, it can be used at closer distances.</p>";
 	iRange += "<dl>";
 	iRange += "<dt>Movement Under Pressure</dt>";
-	iRange += "<dd>You can move within <strong>Very Close</strong> or <strong>Close</strong> range and take an <a href='#define-action'>action</a>. If you move within <strong>Far</strong> or <strong>Very Far</strong> range, you must succeed on an <a href='#define-trait-roll'>Agility Roll</a> to reposition yourself safely.</dd>";
+	iRange += "<dd>You can move within <strong>Very Close</strong> or <strong>Close</strong> range and take an <a href='#define-action'>action</a>. If you're not making another <a href='#define-action'>action roll</a> or move within <strong>Far</strong> or <strong>Very Far</strong> range, you must succeed on an <a href='#define-trait-roll'>Agility Roll</a> to reposition yourself safely.</dd>";
 	iRange += "<dt>Adversary Movement</dt>";
 	iRange += "<dd>When an <a href='#define-adversary'>adversary</a> is spotlighted, they can move within <strong>Close</strong> range and take an <a href='#define-adversary-action'>adversary action</a>. Alternatively, they can mvoe within <a href='#define-range'>Very Far</a> range without taking an action.</dd>";
 	iRange += "</dl>";
